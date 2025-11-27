@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Designer Graphique</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="accueil" class="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1 contenteditable="true" id="heroName">PAKPALI Gilles Essoyota</h1>
+                <h2 contenteditable="true" id="heroTitle">Crabus Designer Graphique & Créatif</h2>
+                <p contenteditable="true" id="heroDesc">
+                    Je crée des identités visuelles uniques qui racontent votre histoire 
+                    et captent l'attention de votre audience. Transformons ensemble vos idées en art.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">Voir mes projets</a>
+                    <a href="#contact" class="btn btn-secondary">Me contacter</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-container" id="profileImageContainer">
+                    <div class="image-placeholder">
+                      <img src="image.jpg" alt="#">
+                    </div>
+                    
+                    <input type="file" id="photoUpload" accept="image/*">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2 class="section-title">Mes Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="icon">🎨</span>
+                <h3 contenteditable="true">Branding & Identité</h3>
+                <p contenteditable="true">Création de logos, chartes graphiques et identités visuelles complètes.</p>
+            </div>
+            <div class="service-card">
+                <span class="icon">💻</span>
+                <h3 contenteditable="true">Design Digital</h3>
+                <p contenteditable="true">Interfaces web, applications mobiles et expériences utilisateur.</p>
+            </div>
+            <div class="service-card">
+                <span class="icon">📱</span>
+                <h3 contenteditable="true">Social Media</h3>
+                <p contenteditable="true">Contenus visuels pour vos réseaux sociaux et campagnes marketing.</p>
+            </div>
+            <div class="service-card">
+                <span class="icon">🖼️</span>
+                <h3 contenteditable="true">Illustration</h3>
+                <p contenteditable="true">Illustrations personnalisées et créations artistiques originales.</p>
+            </div>
+            <div class="service-card">
+                <span class="icon">📄</span>
+                <h3 contenteditable="true">Print Design</h3>
+                <p contenteditable="true">Supports imprimés : flyers, affiches, brochures et cartes de visite.</p>
+            </div>
+            <div class="service-card">
+                <span class="icon">🎬</span>
+                <h3 contenteditable="true">Motion Design</h3>
+                <p contenteditable="true">Animations et vidéos pour dynamiser votre communication.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <h2 class="section-title">Mes Projets</h2>
+        <div class="portfolio-grid" id="portfolioGrid">
+            <div class="portfolio-item">
+                <div class="portfolio-placeholder">
+                      <img src="IMG-20251118-WA0009.jpg" alt="">
+                </div>
+            </div>
+            <div class="portfolio-item">
+                 <div class="portfolio-placeholder">
+                    <img src="GRAPHIC DESIGN.png" alt="">
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-placeholder">
+                    <img src="New Product.png" alt="">
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-placeholder">
+                    <img src="Du fil à la beauté.png" alt="#">
+                </div>
+            </div>
+
+        <div class="portfolio-item">
+                <div class="portfolio-placeholder">
+                    <img src="Noir et blanc minimaliste élégant tendance coiffure post instagram.png" alt="#">
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-placeholder">
+                    <img src="IMG-20251101-WA0014.jpg" alt="#">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="competences">
+        <h2 class="section-title">Compétences</h2>
+        <div class="skills-container" id="skillsContainer">
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span contenteditable="true">Canva</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 85%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span contenteditable="true">Photoshop</span>
+                    <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 70%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span contenteditable="true">Figma / UI Design</span>
+                    <span class="skill-percent">60%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 60%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span contenteditable="true">Adobe Illustrator</span>
+                    <span class="skill-percent">50%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 80%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <section class="contact" id="contact">
+        <div class="contact-container">
+            <h2 class="section-title">Contactez-moi</h2>
+            <p style="color: #ccc; margin-bottom: 40px;">N'hésitez pas à me contacter pour des opportunités de collaboration, de stage ou simplement pour échanger !</p>
+            <div class="contact-grid fade-in">
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:votre.email@example.com">pakpaliessoyota@gmail.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <h3>Téléphone</h3>
+                    <p><a href="tel:+22890000000">+228 92 22 20 43</a></p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">💼</div>
+                    <h3>LinkedIn</h3>
+                    <p><a href="#">/PAKPALI Essoyota Gilles</a></p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">💻</div>
+                    <h3>GitHub</h3>
+                    <p><a href="#">github.com/Gilles228</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-links">
+            <a href="#" contenteditable="true" title="LinkedIn">💼</a>
+            <a href="#" contenteditable="true" title="Instagram">📷</a>
+            <a href="#" contenteditable="true" title="Behance">🎨</a>
+            <a href="#" contenteditable="true" title="Dribbble">🏀</a>
+        </div>
+        <p>&copy; 2025 <span contenteditable="true" id="footerName">CRABUS</span> - DESIGN</p>
+    </footer>
+
+    <script>
+        // Upload photo de profil
+        document.getElementById('photoUpload').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(event) {
+                    const container = document.getElementById('profileImageContainer');
+                    container.innerHTML = `
+                        <img src="${event.target.result}" alt="Photo de profil">
+                        <div class="upload-overlay" onclick="document.getElementById('photoUpload').click()">
+                            📷 Changer la photo
+                        </div>
+                    `;
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // Ajouter un projet au portfolio
+        function addPortfolioItem() {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = 'image/*';
+            input.onchange = function(e) {
+                const file = e.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = function(event) {
+                        const grid = document.getElementById('portfolioGrid');
+                        const uploadBtn = grid.querySelector('.upload-project');
+                        
+                        const newItem = document.createElement('div');
+                        newItem.className = 'portfolio-item';
+                        newItem.innerHTML = `
+                            <img src="${event.target.result}" alt="Projet">
+                            <div class="portfolio-overlay">
+                                <h3 contenteditable="true">Nouveau Projet</h3>
+                                <p contenteditable="true">Description du projet</p>
+                            </div>
+                        `;
+                        
+                        grid.insertBefore(newItem, uploadBtn);
+                    };
+                    reader.readAsDataURL(file);
+                }
+            };
+            input.click();
+        }
+
+        // Ajouter une compétence
+        function addSkill() {
+            const skillName = prompt('Nom de la compétence :');
+            const skillLevel = prompt('Niveau (0-100) :');
+            
+            if (skillName && skillLevel) {
+                const container = document.getElementById('skillsContainer');
+                const newSkill = document.createElement('div');
+                newSkill.className = 'skill-item';
+                newSkill.innerHTML = `
+                    <div class="skill-header">
+                        <span contenteditable="true">${skillName}</span>
+                        <span class="skill-percent">${skillLevel}%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: ${skillLevel}%"></div>
+                    </div>
+                `;
+                container.appendChild(newSkill);
+                
+                setTimeout(() => {
+                    newSkill.querySelector('.skill-progress').style.width = skillLevel + '%';
+                }, 100);
+            }
+        }
+
+        // Animation des barres de compétences au scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const progressBars = entry.target.querySelectorAll('.skill-progress');
+                    progressBars.forEach(bar => {
+                        const width = bar.style.width;
+                        bar.style.width = '0';
+                        setTimeout(() => {
+                            bar.style.width = width;
+                        }, 100);
+                    });
+                }
+            });
+        });
+
+        observer.observe(document.getElementById('competences'));
+
+        // Navigation fluide
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Formulaire de contact
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Message envoyé avec succès !');
+            this.reset();
+        });
+
+        // Synchroniser le nom dans le footer
+        document.getElementById('heroName').addEventListener('input', function() {
+            document.getElementById('footerName').textContent = this.textContent;
+        });
+    </script>
+</body>
+</html>
